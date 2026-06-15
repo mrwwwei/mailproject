@@ -1,0 +1,2 @@
+"""Mail workflow agent package."""
+
